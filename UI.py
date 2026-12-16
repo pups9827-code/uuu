@@ -1,4 +1,4 @@
-from PyQt5 import QtCore, QtWidgets
+from PyQt6 import QtCore, QtWidgets
 
 
 class Ui_MainWindow:
@@ -10,7 +10,7 @@ class Ui_MainWindow:
         self.layout = QtWidgets.QVBoxLayout(self.centralwidget)
 
         self.pushButton = QtWidgets.QPushButton('Нарисовать окружность')
-        self.layout.addWidget(self.pushButton, alignment=QtCore.Qt.AlignLeft)
+        self.layout.addWidget(self.pushButton, alignment=QtCore.Qt.AlignmentFlag.AlignLeft)
 
         self.graphicsView = QtWidgets.QGraphicsView()
         self.layout.addWidget(self.graphicsView)
