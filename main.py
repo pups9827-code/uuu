@@ -1,8 +1,8 @@
 import random
 import sys
 
-from PyQt5.QtGui import QColor, QPen
-from PyQt5.QtWidgets import QApplication, QGraphicsScene, QMainWindow
+from PyQt6.QtGui import QColor, QPen
+from PyQt6.QtWidgets import QApplication, QGraphicsScene, QMainWindow
 from UI import Ui_MainWindow
 
 
@@ -29,4 +29,4 @@ if __name__ == '__main__':
     app = QApplication(sys.argv)
     window = Window()
     window.show()
-    sys.exit(app.exec_())
+    sys.exit(app.exec())
